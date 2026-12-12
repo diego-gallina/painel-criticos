@@ -747,3 +747,72 @@ html[data-tema="escuro"] .sucesso {
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+.acoes-topo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.acoes-topo .botao-exemplo {
+  margin-top: 0;
+  text-decoration: none;
+}
+
+.seletor-idioma {
+  display: inline-flex;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--papel-card);
+}
+
+.botao-idioma {
+  border: none;
+  background: transparent;
+  color: var(--tinta-suave);
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botao-idioma.ativo {
+  background: var(--destaque);
+  color: white;
+}
+
+.meta-telemetria {
+  margin: 12px auto 0;
+  font-size: 0.78rem;
+  color: var(--tinta-suave);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.tabela-scroll {
+  overflow-x: auto;
+}
+
+.tabela-benchmark {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.9rem;
+}
+
+.tabela-benchmark th,
+.tabela-benchmark td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--linha);
+}
+
+.tabela-benchmark th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tinta-suave);
+}

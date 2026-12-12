@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "dry-run",
+  "generatedAt": "2026-12-12T15:26:03.935Z",
+  "datasetSize": 4,
+  "modelsConfigured": {
+    "gemini": "gemini-3.6-flash",
+    "claude": "claude-sonnet-5"
+  },
+  "summaryByProvider": {},
+  "dryRunChecks": [
+    {
+      "caseId": "pt-tcc-ia-municipios",
+      "locale": "pt",
+      "contentType": "tcc",
+      "promptChars": 2100,
+      "expectedPersonaIds": [
+        "marcao",
+        "pele",
+        "didi",
+        "bebeto"
+      ],
+      "fixtureValidation": {
+        "valid": true,
+        "structuralErrors": [],
+        "qualityWarnings": [],
+        "score": 100,
+        "metrics": {
+          "personaCoverage": 1,
+          "quoteGroundingRate": 1,
+          "dashCompliance": true,
+          "avgReactionLength": 204,
+          "scoreSpread": 3,
+          "quotedCount": 5,
+          "groundedCount": 5
+        }
+      }
+    },
+    {
+      "caseId": "en-saas-valuation-dcf",
+      "locale": "en",
+      "contentType": "valuation",
+      "promptChars": 1922,
+      "expectedPersonaIds": [
+        "buy-side-skeptic",
+        "accounting-auditor",
+        "sector-strategist",
+        "devils-advocate"
+      ],
+      "fixtureValidation": {
+        "valid": true,
+        "structuralErrors": [],
+        "qualityWarnings": [],
+        "score": 100,
+        "metrics": {
+          "personaCoverage": 1,
+          "quoteGroundingRate": 1,
+          "dashCompliance": true,
+          "avgReactionLength": 224,
+          "scoreSpread": 2,
+          "quotedCount": 8,
+          "groundedCount": 8
+        }
+      }
+    },
+    {
+      "caseId": "pt-opiniao-produtividade",
+      "locale": "pt",
+      "contentType": "opiniao",
+      "promptChars": 1803,
+      "expectedPersonaIds": [
+        "marcao",
+        "romario",
+        "assis",
+        "bebeto"
+      ],
+      "fixtureValidation": {
+        "valid": null,
+        "score": null,
+        "structuralErrors": [],
+        "qualityWarnings": [
+          "Fixture sem resposta pré-gravada; aguardando execução --mode live."
+        ],
+        "metrics": {
+          "personaCoverage": 0,
+          "quoteGroundingRate": 0,
+          "dashCompliance": true
+        }
+      }
+    },
+    {
+      "caseId": "en-technical-memo-latency",
+      "locale": "en",
+      "contentType": "nota-tecnica",
+      "promptChars": 1729,
+      "expectedPersonaIds": [
+        "buy-side-skeptic",
+        "accounting-auditor",
+        "sector-strategist",
+        "devils-advocate"
+      ],
+      "fixtureValidation": {
+        "valid": null,
+        "score": null,
+        "structuralErrors": [],
+        "qualityWarnings": [
+          "Fixture sem resposta pré-gravada; aguardando execução --mode live."
+        ],
+        "metrics": {
+          "personaCoverage": 0,
+          "quoteGroundingRate": 0,
+          "dashCompliance": true
+        }
+      }
+    }
+  ]
+}

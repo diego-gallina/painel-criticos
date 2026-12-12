@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { CATEGORIAS, CONTENT_TYPES, EXEMPLO_DEMO, getPersonas } from "../lib/personas";
+import { CATEGORIAS, CONTENT_TYPES, DEMO_VALUATION_EN, EXEMPLO_DEMO, getPersonas } from "../lib/personas";
 import { MAX_CARACTERES, EXTENSOES_ACEITAS } from "../lib/config";
 
 const LIMITE_DIARIO_ANALISES = 5;
@@ -37,6 +38,7 @@ function useTema() {
 
 export default function Home() {
   const [tema, setTema] = useTema();
+  const [locale, setLocale] = useState("pt");
   const [tipo, setTipo] = useState("cientifico");
   const [texto, setTexto] = useState("");
   const [carregando, setCarregando] = useState(false);
@@ -58,7 +60,7 @@ export default function Home() {
   const [sugestaoStatus, setSugestaoStatus] = useState(null); // null | "ok" | mensagem de erro
 
   const tipoAtual = CONTENT_TYPES.find((t) => t.id === tipo) || CONTENT_TYPES[0];
-  const personas = useMemo(() => getPersonas(tipo), [tipo]);
+  const personas = useMemo(() => getPersonas(tipo, locale), [tipo, locale]);
   const excedeLimite = texto.length > MAX_CARACTERES;
 
   const tiposFiltrados = useMemo(() => {
@@ -90,12 +92,24 @@ export default function Home() {
   }
 
   function verExemplo() {
+    setLocale("pt");
     setTipo(EXEMPLO_DEMO.contentType);
     setTexto(EXEMPLO_DEMO.texto);
     setArquivoNome(null);
     setErro(null);
     setAviso(null);
     setResultado(EXEMPLO_DEMO.resultado);
+    setExemploAtivo(true);
+  }
+
+  function verExemploValuationEn() {
+    setLocale("en");
+    setTipo(DEMO_VALUATION_EN.contentType);
+    setTexto(DEMO_VALUATION_EN.texto);
+    setArquivoNome(null);
+    setErro(null);
+    setAviso(null);
+    setResultado(DEMO_VALUATION_EN.resultado);
     setExemploAtivo(true);
   }
 
@@ -158,7 +172,7 @@ export default function Home() {
       const resposta = await fetch("/api/analyze", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ texto, contentType: tipo }),
+        body: JSON.stringify({ texto, contentType: tipo, locale }),
       });
 
       const dados = await resposta.json();
@@ -219,12 +233,42 @@ export default function Home() {
         >
           {tema === "claro" ? "🌙" : "☀️"}
         </button>
-        <h1>Painel de Leitores Sintéticos</h1>
-        <p>Cole um texto (ou envie um arquivo) e veja como quatro leitores bem diferentes reagem a ele.</p>
-        <p className="limite-diario">⏳ {LIMITE_DIARIO_ANALISES} análises grátis por dia.</p>
-        <button type="button" className="botao-exemplo" onClick={verExemplo}>
-          👀 Ver um exemplo de resultado
-        </button>
+        <h1>{locale === "en" ? "Synthetic Readers Panel" : "Painel de Leitores Sintéticos"}</h1>
+        <p>
+          {locale === "en"
+            ? "Paste an analytical memo or draft to inspect reactions from four skeptical AI personas."
+            : "Cole um texto (ou envie um arquivo) e veja como quatro leitores bem diferentes reagem a ele."}
+        </p>
+        <p className="limite-diario">
+          ⏳ {locale === "en" ? `${LIMITE_DIARIO_ANALISES} free analyses per day.` : `${LIMITE_DIARIO_ANALISES} análises grátis por dia.`}
+        </p>
+        <div className="acoes-topo">
+          <div className="seletor-idioma" role="group" aria-label="Idioma do painel">
+            <button
+              type="button"
+              className={"botao-idioma" + (locale === "pt" ? " ativo" : "")}
+              onClick={() => setLocale("pt")}
+            >
+              PT
+            </button>
+            <button
+              type="button"
+              className={"botao-idioma" + (locale === "en" ? " ativo" : "")}
+              onClick={() => setLocale("en")}
+            >
+              EN
+            </button>
+          </div>
+          <button type="button" className="botao-exemplo" onClick={verExemplo}>
+            👀 Ver exemplo (PT)
+          </button>
+          <button type="button" className="botao-exemplo" onClick={verExemploValuationEn}>
+            💹 English Valuation Demo
+          </button>
+          <Link href="/benchmark" className="botao-exemplo">
+            📊 Benchmark Gemini vs Claude
+          </Link>
+        </div>
       </header>
 
       <div className="seletor-tipo-busca" ref={seletorRef}>
@@ -385,9 +429,19 @@ export default function Home() {
           </div>
 
           <div className="veredito">
-            <h3>Veredito do painel</h3>
+            <h3>{locale === "en" ? "Panel Verdict" : "Veredito do painel"}</h3>
             <div className="media-nota">{mediaNota}/10</div>
             <p className="frase-consenso">{resultado.veredito}</p>
+            {resultado.meta && (
+              <p className="meta-telemetria">
+                {resultado.meta.provider} ({resultado.meta.model}) · {resultado.meta.latencyMs} ms ·{" "}
+                score {resultado.meta.validation?.score}/100 · grounding{" "}
+                {Math.round((resultado.meta.validation?.quoteGroundingRate || 0) * 100)}%
+                {resultado.meta.estimatedCostUsd?.totalUsd != null
+                  ? ` · ~$${resultado.meta.estimatedCostUsd.totalUsd}`
+                  : ""}
+              </p>
+            )}
           </div>
         </>
       )}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pt-tcc-ia-municipios",
+    "locale": "pt",
+    "contentType": "tcc",
+    "title": "Introdução de TCC sobre exposição municipal à IA (PT-BR)",
+    "text": "A adoção de ferramentas de inteligência artificial generativa cresceu de forma acelerada no Brasil nos últimos anos, mas pouco se sabe sobre como esse fenômeno se distribui entre diferentes municípios do Espírito Santo. Enquanto a literatura internacional já mapeou a exposição ocupacional à IA em economias desenvolvidas, faltam estudos equivalentes voltados para realidades regionais brasileiras, especialmente em estados de porte médio com forte heterogeneidade entre capital e interior.\n\nEste trabalho tem como objetivo mapear a exposição ocupacional à IA nos municípios capixabas, cruzando dados de emprego formal da RAIS com um índice de exposição ocupacional adaptado da literatura internacional. A hipótese central é que municípios com maior concentração de empregos em serviços administrativos e atendimento apresentam exposição mais alta do que municípios com base econômica industrial ou agropecuária. Espera-se que os resultados contribuam para o debate sobre política de qualificação profissional na região."
+  },
+  {
+    "id": "en-saas-valuation-dcf",
+    "locale": "en",
+    "contentType": "valuation",
+    "title": "Meridian Cloud Systems DCF & Comps Memo (EN)",
+    "text": "Meridian Cloud Systems (MCS) generated $142M in FY2025 ARR, growing 24% YoY with 74% GAAP gross margin and -4% GAAP operating margin due to $38M in stock-based compensation. Our base-case DCF assigns an intrinsic equity value of $1.85B ($29.40/share vs. $18.20 current price, implying 61% upside).\n\nKey model assumptions include an 8.2% WACC, 3.5% perpetual terminal growth rate, and free cash flow margin expanding from 2% today to 28% by FY2031 as sales and marketing intensity falls by half. We exclude stock-based compensation from unlevered free cash flow on the grounds that it is a non-cash expense. On relative valuation, MCS trades at 8.1x EV/NTM Revenue, which looks attractive compared to an unweighted peer group median of 12.4x assembled from high-growth AI infrastructure vendors."
+  },
+  {
+    "id": "pt-opiniao-produtividade",
+    "locale": "pt",
+    "contentType": "opiniao",
+    "title": "Artigo de opinião sobre automação e produtividade (PT-BR)",
+    "text": "Empresas brasileiras costumam adotar ferramentas de automação antes de arrumar o próprio processo interno. Quando o fluxo de aprovação já é confuso na planilha, colocar um agente de IA em cima apenas acelera a produção de erros. A promessa de reduzir custos em 40% no primeiro trimestre quase nunca se confirma porque ninguém mediu o tempo gasto corrigindo exceções.\n\nAntes de comprar licenças corporativas, equipes financeiras e jurídicas precisam de três rotinas simples: dono claro para cada decisão, registro auditável de fontes e revisão humana nas exceções críticas. Sem isso, a tecnologia vira apenas mais uma camada cara sobre o mesmo retrabalho."
+  },
+  {
+    "id": "en-technical-memo-latency",
+    "locale": "en",
+    "contentType": "nota-tecnica",
+    "title": "Policy & Architecture Note on Multi-Model Routing (EN)",
+    "text": "Routing all document-review traffic to frontier reasoning models increases median latency to 6.8 seconds and drives unit inference cost above $0.04 per request. A tiered router can send standard schema extraction to a fast flash model while escalating low-confidence responses to a higher-capacity fallback model.\n\nHowever, without deterministic post-generation validation, silent schema drift and ungrounded quotes still reach end users. Adding a lightweight validator with one automatic repair retry ensures strict structural compliance before measuring cost and latency trade-offs across providers."
+  }
+]
