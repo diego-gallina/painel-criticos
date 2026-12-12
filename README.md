@@ -16,10 +16,10 @@ Duas personas são fixas em todo tipo de texto (Marcão, cético de plantão, e 
 ## Rodando local
 
 ```bash
-npm install
+pnpm install
 cp .env.example .env.local
 # edite .env.local e cole GEMINI_API_KEY ou ANTHROPIC_API_KEY
-npm run dev
+pnpm dev
 ```
 
 Abra http://localhost:3000. Rodando local não há limite diário de uso.
