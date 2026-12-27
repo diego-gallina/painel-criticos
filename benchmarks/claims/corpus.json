@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "workplace-survey",
+    "locale": "pt",
+    "sentences": [
+      "A pesquisa ouviu 600 trabalhadores formais e 400 autônomos em maio.",
+      "Entre os autônomos entrevistados, 30% usavam um assistente digital toda semana.",
+      "O uso frequente do assistente estava associado a salários mais altos, sem evidência de causalidade.",
+      "A equipe pretende entrevistar os mesmos trabalhadores em novembro."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "Qual é o plano para novembro?",
+        "options": [
+          "A equipe planeja voltar a ouvir os participantes originais.",
+          "A equipe planeja substituir os participantes por novos entrevistados.",
+          "A equipe já concluiu a segunda rodada de entrevistas."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "A quem se aplica a taxa de uso semanal de 30%?",
+        "options": [
+          "A taxa descreve os autônomos entrevistados.",
+          "A taxa descreve os trabalhadores formais entrevistados.",
+          "A taxa abrange todos os entrevistados."
+        ],
+        "support": [
+          2,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Quem participou da pesquisa de maio?",
+        "options": [
+          "Os autônomos eram maioria entre os entrevistados.",
+          "Os trabalhadores formais eram maioria entre os entrevistados.",
+          "A pesquisa de maio incluiu apenas trabalhadores formais."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Como interpretar a relação entre uso frequente e salários?",
+        "options": [
+          "Os salários maiores levaram ao uso frequente.",
+          "O uso frequente elevou os salários.",
+          "Houve uma associação positiva, mas a causa permanece incerta."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workplace-survey",
+    "locale": "en",
+    "sentences": [
+      "The survey interviewed 600 formal workers and 400 self-employed workers in May.",
+      "Among the self-employed respondents, 30% used a digital assistant every week.",
+      "Frequent assistant use was associated with higher wages, with no evidence of causation.",
+      "The team intends to interview the same workers in November."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What is the plan for November?",
+        "options": [
+          "The team plans to interview the original participants again.",
+          "The team plans to replace the participants with new respondents.",
+          "The team has already completed the second round of interviews."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Who does the 30% weekly usage rate describe?",
+        "options": [
+          "The rate describes self-employed respondents.",
+          "The rate describes respondents in formal employment.",
+          "The rate covers all respondents."
+        ],
+        "support": [
+          2,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Who took part in the May survey?",
+        "options": [
+          "Self-employed workers made up the majority of respondents.",
+          "Formal workers made up the majority of respondents.",
+          "The May survey covered only formal workers."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "How should the relationship between frequent use and wages be interpreted?",
+        "options": [
+          "Higher wages led to frequent use.",
+          "Frequent use raised wages.",
+          "There was a positive association whose cause remains uncertain."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "model-review",
+    "locale": "pt",
+    "sentences": [
+      "O teste avaliou dois modelos com as mesmas 120 perguntas em português.",
+      "O modelo Azul acertou 84 das 100 perguntas que tentou responder.",
+      "A revisão humana cobriu somente as respostas em que os dois avaliadores automáticos discordaram.",
+      "O tempo mediano de resposta do modelo Verde caiu de quatro para três segundos após a atualização."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "O que representa o número 84 no relatório do Azul?",
+        "options": [
+          "O Azul deixou de responder a 84 perguntas.",
+          "O Azul acertou 84 perguntas entre as que tentou responder.",
+          "O Azul acertou 84% do conjunto completo do teste."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Que respostas passaram por revisão humana?",
+        "options": [
+          "A revisão humana se restringiu aos casos de desacordo entre avaliadores automáticos.",
+          "Os revisores humanos escolheram uma amostra aleatória de todas as respostas.",
+          "Os revisores humanos examinaram apenas os casos de consenso automático."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Como as perguntas foram distribuídas?",
+        "options": [
+          "Cada modelo recebeu o conjunto completo de 120 perguntas.",
+          "Cada modelo recebeu 60 perguntas diferentes.",
+          "As 120 perguntas foram traduzidas para o inglês antes do teste."
+        ],
+        "support": [
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Que mudança foi registrada no desempenho do Verde?",
+        "options": [
+          "A média do tempo de resposta caiu um segundo.",
+          "O tempo máximo de resposta caiu para três segundos.",
+          "A mediana do tempo de resposta caiu um segundo."
+        ],
+        "support": [
+          null,
+          null,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "model-review",
+    "locale": "en",
+    "sentences": [
+      "The test evaluated two models on the same 120 questions in Portuguese.",
+      "The Blue model answered 84 out of 100 attempted questions correctly.",
+      "Human review covered only responses for which the two automated graders disagreed.",
+      "The Green model’s median response time fell from four to three seconds after the update."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What does the number 84 represent in the Blue model report?",
+        "options": [
+          "Blue left 84 questions unanswered.",
+          "Blue got 84 questions right among those it attempted.",
+          "Blue answered 84% of the full test set correctly."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Which responses went through human review?",
+        "options": [
+          "Human review was limited to disagreements between automated graders.",
+          "Human reviewers picked a random sample of all responses.",
+          "Human reviewers examined only cases of automated consensus."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "How were the questions allocated?",
+        "options": [
+          "Each model received the full set of 120 questions.",
+          "Each model received 60 different questions.",
+          "The 120 questions were translated into English before the test."
+        ],
+        "support": [
+          1,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "What change was recorded in Green’s performance?",
+        "options": [
+          "Mean response time fell by one second.",
+          "Maximum response time fell to three seconds.",
+          "Median response time fell by one second."
+        ],
+        "support": [
+          null,
+          null,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quarterly-accounts",
+    "locale": "pt",
+    "sentences": [
+      "No segundo trimestre, a cooperativa registrou receita líquida de R$ 12 milhões.",
+      "A margem operacional passou de 8% para 10% em relação ao trimestre anterior.",
+      "A diretoria projeta investir R$ 3 milhões em equipamentos no próximo ano.",
+      "O saldo de caixa no fim de junho incluía R$ 500 mil reservados para pagar fornecedores."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "A que se referem os R$ 12 milhões?",
+        "options": [
+          "O valor corresponde à receita bruta do primeiro semestre.",
+          "O valor corresponde à receita líquida do segundo trimestre.",
+          "O valor corresponde ao lucro líquido do segundo trimestre."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Como foram classificados os R$ 500 mil no fim de junho?",
+        "options": [
+          "O valor ainda integrava o caixa e tinha destino definido.",
+          "O valor já havia sido transferido aos fornecedores.",
+          "O valor estava disponível para distribuição aos cooperados."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Qual é a situação dos R$ 3 milhões destinados a equipamentos?",
+        "options": [
+          "A diretoria cancelou a previsão de investimento.",
+          "A cooperativa já pagou pelos equipamentos.",
+          "O investimento está previsto para o próximo ano."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Como variou a margem operacional na comparação trimestral?",
+        "options": [
+          "A margem operacional teve alta relativa de 2%.",
+          "A margem operacional aumentou dois pontos percentuais.",
+          "A margem operacional caiu dois pontos percentuais."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quarterly-accounts",
+    "locale": "en",
+    "sentences": [
+      "In the second quarter, the cooperative reported net revenue of BRL 12 million.",
+      "The operating margin rose from 8% to 10% compared with the previous quarter.",
+      "Management expects to invest BRL 3 million in equipment next year.",
+      "The cash balance at the end of June included BRL 500,000 earmarked for supplier payments."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What does the BRL 12 million refer to?",
+        "options": [
+          "The amount represents gross revenue for the first half of the year.",
+          "The amount represents second-quarter net revenue.",
+          "The amount represents second-quarter net profit."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "How was the BRL 500,000 classified at the end of June?",
+        "options": [
+          "The amount was still part of the cash balance and had a designated use.",
+          "The amount had already been transferred to suppliers.",
+          "The amount was available for distribution to cooperative members."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "What is the status of the BRL 3 million for equipment?",
+        "options": [
+          "Management has cancelled the investment plan.",
+          "The cooperative has already paid for the equipment.",
+          "The investment is planned for next year."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "How did the operating margin change from the previous quarter?",
+        "options": [
+          "The operating margin rose by 2% in relative terms.",
+          "The operating margin rose by two percentage points.",
+          "The operating margin fell by two percentage points."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "training-grants",
+    "locale": "pt",
+    "sentences": [
+      "O programa de qualificação recebeu 900 inscrições para 300 vagas.",
+      "A prefeitura reservou metade das vagas para pessoas desempregadas há mais de um ano.",
+      "Dos 260 alunos que começaram as aulas, 208 receberam o certificado.",
+      "A equipe medirá a taxa de emprego seis meses após o término do curso."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "Quando será avaliada a situação de emprego?",
+        "options": [
+          "A medição está prevista para seis meses depois do fim do curso.",
+          "A equipe concluiu a medição seis meses antes das aulas.",
+          "A medição ocorrerá seis meses após a inscrição."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "O que os números indicam sobre a procura pelo curso?",
+        "options": [
+          "O curso ofereceu 900 vagas.",
+          "Houve três inscrições por vaga.",
+          "Houve três vagas por inscrição."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Qual foi o critério de reserva de vagas?",
+        "options": [
+          "Todas as vagas foram reservadas para pessoas com mais de um ano de desemprego.",
+          "Metade das vagas foi destinada a qualquer pessoa sem emprego.",
+          "Metade das vagas foi reservada para pessoas com mais de um ano de desemprego."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Qual foi a taxa de certificação entre os alunos que começaram o curso?",
+        "options": [
+          "O certificado chegou a 80% dos alunos que iniciaram as aulas.",
+          "O certificado chegou a 80% de todos os inscritos no processo seletivo.",
+          "Apenas 20% dos alunos que iniciaram as aulas receberam certificados."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "training-grants",
+    "locale": "en",
+    "sentences": [
+      "The training programme received 900 applications for 300 places.",
+      "The city reserved half the places for people who had been unemployed for more than a year.",
+      "Of the 260 students who started classes, 208 received a certificate.",
+      "The team will measure the employment rate six months after the course ends."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "When will employment status be assessed?",
+        "options": [
+          "Measurement is planned for six months after the course ends.",
+          "The team finished measuring employment six months before classes started.",
+          "Measurement will take place six months after application."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "What do the figures indicate about demand for the course?",
+        "options": [
+          "The course offered 900 places.",
+          "There were three applications per place.",
+          "There were three places per application."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "What was the reservation rule?",
+        "options": [
+          "All places were reserved for people with more than a year of unemployment.",
+          "Half the places were set aside for anyone without a job.",
+          "Half the places were reserved for people with more than a year of unemployment."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "What was the certification rate among students who started the course?",
+        "options": [
+          "Certificates went to 80% of students who started classes.",
+          "Certificates went to 80% of all applicants.",
+          "Only 20% of students who started classes received certificates."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "energy-rebate",
+    "locale": "pt",
+    "sentences": [
+      "O desconto na conta de luz dependia da renda por pessoa da família.",
+      "As famílias do quinto mais pobre receberam 40% do valor total dos descontos.",
+      "O desconto médio mensal foi de R$ 45 na zona rural e de R$ 30 na zona urbana.",
+      "A auditoria excluiu do cálculo de cobertura os domicílios sem medidor individual."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "O que mede a parcela de 40%?",
+        "options": [
+          "Ela mede a fração de famílias pobres que receberam algum desconto.",
+          "Ela mede a redução média na conta de cada família pobre.",
+          "Ela mede a fração dos recursos destinada aos 20% mais pobres."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Quais domicílios ficaram fora da estimativa de cobertura?",
+        "options": [
+          "A estimativa excluiu todos os domicílios rurais.",
+          "A estimativa excluiu os domicílios sem medidor próprio.",
+          "A estimativa excluiu os domicílios com medidor próprio."
+        ],
+        "support": [
+          null,
+          4,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Como os valores médios se comparam?",
+        "options": [
+          "Na zona urbana, o desconto médio mensal foi R$ 15 maior.",
+          "O desconto médio mensal foi igual nas duas áreas.",
+          "Na zona rural, o desconto médio mensal foi R$ 15 maior."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Que renda determinava o acesso ao desconto?",
+        "options": [
+          "A regra considerava a renda familiar por pessoa.",
+          "A regra considerava apenas o salário do titular da conta.",
+          "A regra considerava somente a renda total da família."
+        ],
+        "support": [
+          1,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "energy-rebate",
+    "locale": "en",
+    "sentences": [
+      "Eligibility for the electricity rebate depended on household income per person.",
+      "Households in the poorest fifth received 40% of the total value of rebates.",
+      "The average monthly rebate was BRL 45 in rural areas and BRL 30 in urban areas.",
+      "The audit excluded households without individual meters from the coverage calculation."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What does the 40% share measure?",
+        "options": [
+          "It measures the fraction of poor households that received any rebate.",
+          "It measures the average reduction in each poor household’s bill.",
+          "It measures the fraction of funds allocated to the poorest 20%."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Which households were left out of the coverage estimate?",
+        "options": [
+          "The estimate excluded all rural households.",
+          "The estimate excluded households without a meter of their own.",
+          "The estimate excluded households with a meter of their own."
+        ],
+        "support": [
+          null,
+          4,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "How do the average amounts compare?",
+        "options": [
+          "The average monthly rebate was BRL 15 higher in urban areas.",
+          "The average monthly rebate was equal in both areas.",
+          "The average monthly rebate was BRL 15 higher in rural areas."
+        ],
+        "support": [
+          null,
+          null,
+          3
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Which income measure determined eligibility for the rebate?",
+        "options": [
+          "The rule considered household income per person.",
+          "The rule considered only the account holder’s salary.",
+          "The rule considered total household income alone."
+        ],
+        "support": [
+          1,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rain-forecast",
+    "locale": "pt",
+    "sentences": [
+      "O laboratório treinou o modelo de chuva com dados de 2016 a 2022.",
+      "O teste usou dados de 2023 de uma única estação no litoral.",
+      "Nos 50 dias com previsão de 70% de chance de chuva, choveu em 30.",
+      "A versão nova reduziu os falsos alarmes de chuva, mas deixou passar mais tempestades."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "Qual foi o período de treinamento do modelo?",
+        "options": [
+          "O treinamento incluiu observações de 2023.",
+          "O treinamento usou apenas observações de 2022.",
+          "O treinamento usou observações de 2016 a 2022."
+        ],
+        "support": [
+          null,
+          null,
+          1
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Qual foi a frequência observada de chuva nesses 50 dias?",
+        "options": [
+          "Choveu em 60% dos dias considerados.",
+          "Choveu em 70% dos dias considerados.",
+          "Choveu em 30% dos dias considerados."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Qual foi a abrangência geográfica do teste de 2023?",
+        "options": [
+          "O teste cobriu todas as estações do litoral.",
+          "O teste ficou restrito a uma estação costeira.",
+          "O teste reuniu estações do litoral e do interior."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Qual foi o efeito da atualização nos erros de previsão?",
+        "options": [
+          "A nova versão detectou mais tempestades e emitiu mais alarmes falsos.",
+          "A nova versão emitiu menos alarmes falsos e perdeu mais tempestades.",
+          "A nova versão reduziu os dois tipos de erro."
+        ],
+        "support": [
+          null,
+          4,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rain-forecast",
+    "locale": "en",
+    "sentences": [
+      "The lab trained the rainfall model on data from 2016 to 2022.",
+      "The test used 2023 data from a single coastal station.",
+      "Of the 50 days with a forecast of a 70% chance of rain, 30 had rain.",
+      "The new version reduced false rain alarms but missed more storms."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What was the model’s training period?",
+        "options": [
+          "Training included observations from 2023.",
+          "Training used only observations from 2022.",
+          "Training used observations from 2016 to 2022."
+        ],
+        "support": [
+          null,
+          null,
+          1
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "What was the observed frequency of rain over those 50 days?",
+        "options": [
+          "It rained on 60% of those days.",
+          "It rained on 70% of those days.",
+          "It rained on 30% of those days."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "What was the geographic scope of the 2023 test?",
+        "options": [
+          "The test covered all coastal stations.",
+          "The test was limited to one coastal station.",
+          "The test included coastal and inland stations."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "How did the update affect forecast errors?",
+        "options": [
+          "The new version detected more storms and issued more false alarms.",
+          "The new version issued fewer false alarms and missed more storms.",
+          "The new version reduced both types of error."
+        ],
+        "support": [
+          null,
+          4,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clinic-triage",
+    "locale": "pt",
+    "sentences": [
+      "A triagem automática foi testada apenas em pedidos de consulta sem urgência.",
+      "A clínica encaminhou para revisão manual os pedidos com pontuação inferior a 60.",
+      "Em abril, a equipe mudou a classificação de 12 dos 80 pedidos revisados.",
+      "O relatório de maio excluiu os pedidos cancelados antes da consulta."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "Qual foi a proporção de classificações alteradas entre os pedidos revisados em abril?",
+        "options": [
+          "A equipe alterou a classificação de 15% dos pedidos revisados.",
+          "A equipe alterou a classificação de 12% dos pedidos revisados.",
+          "A equipe manteve a classificação de apenas 15% dos pedidos revisados."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Que condição acionava a revisão manual?",
+        "options": [
+          "A revisão era reservada aos pedidos com pontuação acima de 60.",
+          "Uma pontuação abaixo de 60 levava o pedido à revisão.",
+          "A revisão só ocorria quando a pontuação era exatamente 60."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Que exclusão foi aplicada ao relatório de maio?",
+        "options": [
+          "Os pedidos cancelados foram os únicos incluídos no relatório.",
+          "Todos os pedidos que exigiram revisão manual ficaram fora do relatório.",
+          "Os pedidos cancelados antes da consulta ficaram fora do relatório."
+        ],
+        "support": [
+          null,
+          null,
+          4
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Qual era o escopo do teste de triagem?",
+        "options": [
+          "O teste incluiu apenas solicitações urgentes.",
+          "O teste incluiu apenas solicitações de consulta sem urgência.",
+          "O teste incluiu pedidos de consulta de todos os níveis de urgência."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clinic-triage",
+    "locale": "en",
+    "sentences": [
+      "Automated triage was tested only on non-urgent appointment requests.",
+      "The clinic sent requests scoring below 60 for manual review.",
+      "In April, the team changed the classification of 12 of the 80 requests reviewed.",
+      "The May report excluded requests cancelled before the appointment."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What proportion of reviewed requests changed classification in April?",
+        "options": [
+          "The team reclassified 15% of the reviewed requests.",
+          "The team reclassified 12% of the reviewed requests.",
+          "The team kept the original classification for only 15% of the reviewed requests."
+        ],
+        "support": [
+          3,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "What condition triggered manual review?",
+        "options": [
+          "Review was reserved for requests scoring above 60.",
+          "A score below 60 sent a request to review.",
+          "Review took place only when the score was exactly 60."
+        ],
+        "support": [
+          null,
+          2,
+          null
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "Which exclusion was applied to the May report?",
+        "options": [
+          "Cancelled requests were the only ones included in the report.",
+          "All requests requiring manual review were left out of the report.",
+          "Requests cancelled before the appointment were left out of the report."
+        ],
+        "support": [
+          null,
+          null,
+          4
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "What was the scope of the triage test?",
+        "options": [
+          "The test included only urgent requests.",
+          "The test included only non-urgent appointment requests.",
+          "The test included appointment requests at every level of urgency."
+        ],
+        "support": [
+          null,
+          1,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bus-service",
+    "locale": "pt",
+    "sentences": [
+      "O passe gratuito vale apenas aos domingos nas linhas municipais.",
+      "A contagem de passageiros registra cada embarque, inclusive nas baldeações.",
+      "Em junho, os embarques de domingo cresceram 18% frente a junho do ano anterior.",
+      "A empresa estima que a nova garagem permitirá acrescentar oito viagens diárias a partir de agosto."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "Qual foi a base de comparação da alta de 18%?",
+        "options": [
+          "A comparação usou os embarques de sábado do mesmo mês.",
+          "A comparação usou os embarques de domingo de junho do ano anterior.",
+          "A comparação usou todos os embarques do mês anterior."
+        ],
+        "support": [
+          null,
+          3,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "Quando e onde o passe gratuito pode ser usado?",
+        "options": [
+          "O passe é válido nas linhas municipais durante todo o fim de semana.",
+          "O passe é válido nas linhas intermunicipais aos domingos.",
+          "O passe é válido nas linhas municipais aos domingos."
+        ],
+        "support": [
+          null,
+          null,
+          1
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "O que se sabe sobre as oito viagens diárias adicionais?",
+        "options": [
+          "A empresa prevê a possibilidade de ampliar a oferta a partir de agosto.",
+          "A empresa confirmou a retirada de oito viagens diárias em agosto.",
+          "A empresa já opera as viagens adicionais desde junho."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "Como entra na contagem uma viagem com uma troca de ônibus?",
+        "options": [
+          "A viagem gera um único registro por passageiro.",
+          "A viagem fica fora da contagem por incluir uma troca.",
+          "A viagem gera dois registros de embarque."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bus-service",
+    "locale": "en",
+    "sentences": [
+      "The free pass is valid only on Sundays on municipal routes.",
+      "The passenger count records each boarding, including transfers.",
+      "In June, Sunday boardings rose 18% compared with June of the previous year.",
+      "The operator estimates that the new depot will allow eight extra daily trips from August."
+    ],
+    "items": [
+      {
+        "id": "q1",
+        "question": "What was the baseline for the 18% increase?",
+        "options": [
+          "The comparison used Saturday boardings in the same month.",
+          "The comparison used Sunday boardings in June of the previous year.",
+          "The comparison used all boardings in the preceding month."
+        ],
+        "support": [
+          null,
+          3,
+          null
+        ]
+      },
+      {
+        "id": "q2",
+        "question": "When and where can the free pass be used?",
+        "options": [
+          "The pass is valid on municipal routes throughout the weekend.",
+          "The pass is valid on intercity routes on Sundays.",
+          "The pass is valid on municipal routes on Sundays."
+        ],
+        "support": [
+          null,
+          null,
+          1
+        ]
+      },
+      {
+        "id": "q3",
+        "question": "What is known about the eight extra daily trips?",
+        "options": [
+          "The operator expects it may expand service from August.",
+          "The operator confirmed it would remove eight daily trips in August.",
+          "The operator has already been running the extra trips since June."
+        ],
+        "support": [
+          4,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "q4",
+        "question": "How does a trip with one bus change enter the count?",
+        "options": [
+          "The trip generates a single record per passenger.",
+          "The trip is excluded because it involves a transfer.",
+          "The trip generates two boarding records."
+        ],
+        "support": [
+          null,
+          null,
+          2
+        ]
+      }
+    ]
+  }
+]
