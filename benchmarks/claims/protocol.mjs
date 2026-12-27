@@ -98,12 +98,16 @@ export function stats(rows) {
     supportRate:n ? counts.supported/n : null}
 }
 // Select independently of outcome within each model × language stratum.
-export function sample(rows) {
+export function sample(rows, kind='baseline') {
   const rank = r=>hash(['review-v1',r.id])
   const order = (a,b)=>rank(a).localeCompare(rank(b),'en')
+  const eligible=rows.filter(r=>!['invalid','abstained'].includes(r.label))
+  // The first CPU run had no eligible records in one stratum. For open
+  // models, include the entire eligible set, preserving the blind shuffle.
+  if(kind==='open')return eligible.sort(order)
   const result=[]
   for (const m of new Set(rows.map(r=>r.model))) for (const l of ['pt','en']) {
-    const bucket=rows.filter(r=>r.model===m && r.locale===l && !['invalid','abstained'].includes(r.label))
+    const bucket=eligible.filter(r=>r.model===m && r.locale===l)
     result.push(...bucket.sort(order).slice(0,16))
   }
   return result.sort(order)
@@ -116,18 +120,22 @@ export function compare(sampled,runId,audit) {
       throw Error('Unknown or duplicate review ID or invalid label')
     pairs.set(id,label)
   }
-  const confusion = {}, disagreements=[]
+  const confusion = {}, disagreements=[], groups=new Map()
   let certain=0,errors=0,abstentions=0
   for (const r of sampled) {
     const h = pairs.get(r.id)
     if (!h) throw Error('Finish every sampled item before reporting')
     const key=r.label+' / '+h
     confusion[key]=(confusion[key]||0)+1
+    const group=r.model+' / '+r.locale
+    if(!groups.has(group))groups.set(group,{n:0,certain:0,errors:0})
+    const g=groups.get(group)
+    g.n++
     if (h==='uncertain') continue
     if (r.label==='uncertain') {abstentions++; continue}
-    certain++
-    if (h!==r.label){errors++;disagreements.push(r.id)}
+    certain++; g.certain++
+    if (h!==r.label){errors++;g.errors++;disagreements.push(r.id)}
   }
   return {reviewed:pairs.size,uncertain:sampled.length-certain-abstentions,
-    abstentions,certain,errors,disagreements,confusion}
+    abstentions,certain,errors,disagreements,confusion,groups:Object.fromEntries(groups)}
 }

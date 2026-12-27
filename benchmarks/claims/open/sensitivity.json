@@ -1,0 +1,99 @@
+{
+  "spec": "ad85b553fbd43a1f6e274f5d0777e8359e26b52ab358f7c17b8801d2c90b3ee4",
+  "kind": "open",
+  "results": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "locale": "pt",
+      "n": 32,
+      "supported": 0,
+      "misused": 6,
+      "not_found": 17,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 9,
+      "literal": 6,
+      "correct": 11,
+      "supportRate": 0
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "locale": "en",
+      "n": 32,
+      "supported": 4,
+      "misused": 18,
+      "not_found": 10,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 22,
+      "correct": 11,
+      "supportRate": 0.125
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "locale": "pt",
+      "n": 32,
+      "supported": 10,
+      "misused": 6,
+      "not_found": 16,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 16,
+      "correct": 28,
+      "supportRate": 0.3125
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "locale": "en",
+      "n": 32,
+      "supported": 0,
+      "misused": 0,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 32,
+      "literal": 0,
+      "correct": 27,
+      "supportRate": 0
+    }
+  ],
+  "gaps": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "both": 0,
+      "onlyPT": 0,
+      "onlyEN": 4,
+      "neither": 28,
+      "ptMinusEnPP": -12.5
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "both": 0,
+      "onlyPT": 10,
+      "onlyEN": 0,
+      "neither": 22,
+      "ptMinusEnPP": 31.25
+    }
+  ],
+  "overall": {
+    "n": 128,
+    "supported": 14,
+    "misused": 30,
+    "not_found": 43,
+    "uncertain": 0,
+    "invalid": 0,
+    "abstained": 41,
+    "literal": 44,
+    "correct": 77,
+    "supportRate": 0.109375
+  },
+  "human": null,
+  "extraction": {
+    "delimited": 10,
+    "unchanged": 49,
+    "first-sentence": 28,
+    "abstention": 41
+  }
+}

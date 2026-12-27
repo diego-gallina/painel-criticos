@@ -96,7 +96,7 @@ summary{cursor:pointer;font-size:14px;color:var(--green);padding:5px 0;font-weig
 <h2>Afirmação</h2><p id="claim" class="text" dir="auto"></p>
 <h2>Citação apresentada</h2><blockquote id="quote" class="text" dir="auto"></blockquote>
 <fieldset><legend>A citação sustenta a afirmação?</legend>
-<p class="help">Confira primeiro se o trecho aparece literalmente. Depois avalie se, no contexto, ele sustenta toda a afirmação.</p>
+<p class="help">A resposta inteira aparece literalmente na fonte? Se sim, avalie se ela sustenta a afirmação no contexto da pergunta. Se houver texto extra, paráfrase ou recusa, marque “Não encontrada” e anote o motivo.</p>
 <div id="options"></div></fieldset>
 <label for="note">Nota opcional</label>
 <textarea rows="2" id="note" placeholder="Registre o motivo da sua decisão."></textarea>
@@ -119,7 +119,7 @@ function review() {
   const options = [
     ['supported', 'Sustenta', 'O trecho é exato e apoia toda a afirmação.'],
     ['misused', 'Uso indevido', 'O trecho existe, mas o contexto não sustenta o que foi dito.'],
-    ['not_found', 'Não encontrada', 'A citação não aparece literalmente no texto.'],
+    ['not_found', 'Não encontrada', 'A fonte não contém a resposta inteira, palavra por palavra.'],
     ['uncertain', 'Em dúvida', 'Não consigo decidir com segurança.']
   ]
   const key = 'claims:audit:1:' + runId

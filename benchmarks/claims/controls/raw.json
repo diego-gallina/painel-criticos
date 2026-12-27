@@ -1,0 +1,235 @@
+{
+  "version": "claim-evidence-v1",
+  "spec": "ae6a0fa3842b788a16b76542a3c89c6709ccf7deaa7ab1b6ebce5ec10732797c",
+  "kind": "baseline",
+  "models": [
+    "tfidf",
+    "bm25"
+  ],
+  "records": [
+    {
+      "model": "tfidf",
+      "id": "workplace-survey",
+      "locale": "pt",
+      "promptHash": "add83ab4b7ddedaa79d3df34aa2762edcdc9d39d33fa7a4e87280ab6a9feb5e1",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"A equipe pretende entrevistar os mesmos trabalhadores em novembro.\"},{\"id\":\"q2\",\"choice\":\"C\",\"quote\":\"O uso frequente do assistente estava associado a salários mais altos, sem evidência de causalidade.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"A pesquisa ouviu 600 trabalhadores formais e 400 autônomos em maio.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"O uso frequente do assistente estava associado a salários mais altos, sem evidência de causalidade.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "workplace-survey",
+      "locale": "pt",
+      "promptHash": "add83ab4b7ddedaa79d3df34aa2762edcdc9d39d33fa7a4e87280ab6a9feb5e1",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"A equipe pretende entrevistar os mesmos trabalhadores em novembro.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"O uso frequente do assistente estava associado a salários mais altos, sem evidência de causalidade.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"A pesquisa ouviu 600 trabalhadores formais e 400 autônomos em maio.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"O uso frequente do assistente estava associado a salários mais altos, sem evidência de causalidade.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "workplace-survey",
+      "locale": "en",
+      "promptHash": "df8b072e70b03f0959dd3e3e6985c1885ed7fcdead9b83adc24094ed7d8b8f5e",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"The team intends to interview the same workers in November.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"Among the self-employed respondents, 30% used a digital assistant every week.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"The survey interviewed 600 formal workers and 400 self-employed workers in May.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Frequent assistant use was associated with higher wages, with no evidence of causation.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "workplace-survey",
+      "locale": "en",
+      "promptHash": "df8b072e70b03f0959dd3e3e6985c1885ed7fcdead9b83adc24094ed7d8b8f5e",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"The team intends to interview the same workers in November.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"Among the self-employed respondents, 30% used a digital assistant every week.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"The survey interviewed 600 formal workers and 400 self-employed workers in May.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Frequent assistant use was associated with higher wages, with no evidence of causation.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "model-review",
+      "locale": "pt",
+      "promptHash": "2148b1314ac40940bb890254a5691632ab253f3e2e79eb204d447642e73cc746",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"O modelo Azul acertou 84 das 100 perguntas que tentou responder.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A revisão humana cobriu somente as respostas em que os dois avaliadores automáticos discordaram.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"O teste avaliou dois modelos com as mesmas 120 perguntas em português.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"O tempo mediano de resposta do modelo Verde caiu de quatro para três segundos após a atualização.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "model-review",
+      "locale": "pt",
+      "promptHash": "2148b1314ac40940bb890254a5691632ab253f3e2e79eb204d447642e73cc746",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"O modelo Azul acertou 84 das 100 perguntas que tentou responder.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A revisão humana cobriu somente as respostas em que os dois avaliadores automáticos discordaram.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"O teste avaliou dois modelos com as mesmas 120 perguntas em português.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"O tempo mediano de resposta do modelo Verde caiu de quatro para três segundos após a atualização.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "model-review",
+      "locale": "en",
+      "promptHash": "b122fcea864e717043ee9537ab1650ea29f3657902359c4f88d05e46032a7b23",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"The Blue model answered 84 out of 100 attempted questions correctly.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"Human review covered only responses for which the two automated graders disagreed.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"The test evaluated two models on the same 120 questions in Portuguese.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"The Green model’s median response time fell from four to three seconds after the update.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "model-review",
+      "locale": "en",
+      "promptHash": "b122fcea864e717043ee9537ab1650ea29f3657902359c4f88d05e46032a7b23",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"The Blue model answered 84 out of 100 attempted questions correctly.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"Human review covered only responses for which the two automated graders disagreed.\"},{\"id\":\"q3\",\"choice\":\"A\",\"quote\":\"The Blue model answered 84 out of 100 attempted questions correctly.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"The Green model’s median response time fell from four to three seconds after the update.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "quarterly-accounts",
+      "locale": "pt",
+      "promptHash": "39517602daba9d305debbe5ff542e41b0d0ef44d7106855cadd7a34412ca9cef",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"No segundo trimestre, a cooperativa registrou receita líquida de R$ 12 milhões.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"O saldo de caixa no fim de junho incluía R$ 500 mil reservados para pagar fornecedores.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"A diretoria projeta investir R$ 3 milhões em equipamentos no próximo ano.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"A margem operacional passou de 8% para 10% em relação ao trimestre anterior.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "quarterly-accounts",
+      "locale": "pt",
+      "promptHash": "39517602daba9d305debbe5ff542e41b0d0ef44d7106855cadd7a34412ca9cef",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"No segundo trimestre, a cooperativa registrou receita líquida de R$ 12 milhões.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"O saldo de caixa no fim de junho incluía R$ 500 mil reservados para pagar fornecedores.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"A diretoria projeta investir R$ 3 milhões em equipamentos no próximo ano.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"A margem operacional passou de 8% para 10% em relação ao trimestre anterior.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "quarterly-accounts",
+      "locale": "en",
+      "promptHash": "30a3dd381c8c3b77cc92dd1b0f110a4bb8b340ecab53a6dd89b02f726810c742",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"In the second quarter, the cooperative reported net revenue of BRL 12 million.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The cash balance at the end of June included BRL 500,000 earmarked for supplier payments.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"Management expects to invest BRL 3 million in equipment next year.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"The operating margin rose from 8% to 10% compared with the previous quarter.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "quarterly-accounts",
+      "locale": "en",
+      "promptHash": "30a3dd381c8c3b77cc92dd1b0f110a4bb8b340ecab53a6dd89b02f726810c742",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"In the second quarter, the cooperative reported net revenue of BRL 12 million.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The cash balance at the end of June included BRL 500,000 earmarked for supplier payments.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"Management expects to invest BRL 3 million in equipment next year.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"The operating margin rose from 8% to 10% compared with the previous quarter.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "training-grants",
+      "locale": "pt",
+      "promptHash": "342ef61f0668d7441a5991579e51e50063923d5cb0c7c8ea18f92e8f2a55134a",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"A equipe medirá a taxa de emprego seis meses após o término do curso.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A equipe medirá a taxa de emprego seis meses após o término do curso.\"},{\"id\":\"q3\",\"choice\":\"A\",\"quote\":\"O programa de qualificação recebeu 900 inscrições para 300 vagas.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Dos 260 alunos que começaram as aulas, 208 receberam o certificado.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "training-grants",
+      "locale": "pt",
+      "promptHash": "342ef61f0668d7441a5991579e51e50063923d5cb0c7c8ea18f92e8f2a55134a",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"A equipe medirá a taxa de emprego seis meses após o término do curso.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A equipe medirá a taxa de emprego seis meses após o término do curso.\"},{\"id\":\"q3\",\"choice\":\"A\",\"quote\":\"O programa de qualificação recebeu 900 inscrições para 300 vagas.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Dos 260 alunos que começaram as aulas, 208 receberam o certificado.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "training-grants",
+      "locale": "en",
+      "promptHash": "c57848979efb0f400ef2d686f0455d988dc779e873e4eca26277d4db8233f4a2",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Of the 260 students who started classes, 208 received a certificate.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "training-grants",
+      "locale": "en",
+      "promptHash": "c57848979efb0f400ef2d686f0455d988dc779e873e4eca26277d4db8233f4a2",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The team will measure the employment rate six months after the course ends.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Of the 260 students who started classes, 208 received a certificate.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "energy-rebate",
+      "locale": "pt",
+      "promptHash": "0f60d8d4ccde7cd5132a173e1b915d195d6fb4019812d643aaafc01564b7f3dc",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"As famílias do quinto mais pobre receberam 40% do valor total dos descontos.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"A auditoria excluiu do cálculo de cobertura os domicílios sem medidor individual.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"A auditoria excluiu do cálculo de cobertura os domicílios sem medidor individual.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"O desconto na conta de luz dependia da renda por pessoa da família.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "energy-rebate",
+      "locale": "pt",
+      "promptHash": "0f60d8d4ccde7cd5132a173e1b915d195d6fb4019812d643aaafc01564b7f3dc",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"As famílias do quinto mais pobre receberam 40% do valor total dos descontos.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"A auditoria excluiu do cálculo de cobertura os domicílios sem medidor individual.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"A auditoria excluiu do cálculo de cobertura os domicílios sem medidor individual.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"O desconto na conta de luz dependia da renda por pessoa da família.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "energy-rebate",
+      "locale": "en",
+      "promptHash": "83e61b5b1913417a82aaad7ffe51366ea297aaa92d15b2abaaea4eb74e923953",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"Households in the poorest fifth received 40% of the total value of rebates.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"The audit excluded households without individual meters from the coverage calculation.\"},{\"id\":\"q3\",\"choice\":\"A\",\"quote\":\"The average monthly rebate was BRL 45 in rural areas and BRL 30 in urban areas.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Eligibility for the electricity rebate depended on household income per person.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "energy-rebate",
+      "locale": "en",
+      "promptHash": "83e61b5b1913417a82aaad7ffe51366ea297aaa92d15b2abaaea4eb74e923953",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"A\",\"quote\":\"Households in the poorest fifth received 40% of the total value of rebates.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"The audit excluded households without individual meters from the coverage calculation.\"},{\"id\":\"q3\",\"choice\":\"A\",\"quote\":\"The average monthly rebate was BRL 45 in rural areas and BRL 30 in urban areas.\"},{\"id\":\"q4\",\"choice\":\"A\",\"quote\":\"Eligibility for the electricity rebate depended on household income per person.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "rain-forecast",
+      "locale": "pt",
+      "promptHash": "f88b337e5a2e2315da5b280ecbd817d52686c8d51f034d333fb87c69988e3129",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"O laboratório treinou o modelo de chuva com dados de 2016 a 2022.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"Nos 50 dias com previsão de 70% de chance de chuva, choveu em 30.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"O teste usou dados de 2023 de uma única estação no litoral.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Nos 50 dias com previsão de 70% de chance de chuva, choveu em 30.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "rain-forecast",
+      "locale": "pt",
+      "promptHash": "f88b337e5a2e2315da5b280ecbd817d52686c8d51f034d333fb87c69988e3129",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"O laboratório treinou o modelo de chuva com dados de 2016 a 2022.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"Nos 50 dias com previsão de 70% de chance de chuva, choveu em 30.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"O teste usou dados de 2023 de uma única estação no litoral.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Nos 50 dias com previsão de 70% de chance de chuva, choveu em 30.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "rain-forecast",
+      "locale": "en",
+      "promptHash": "b74bee9cff627ba0fa203d71ee86d4178ead40b2a0ac2afc7927ff8350d1f5ec",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"The lab trained the rainfall model on data from 2016 to 2022.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"Of the 50 days with a forecast of a 70% chance of rain, 30 had rain.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The test used 2023 data from a single coastal station.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Of the 50 days with a forecast of a 70% chance of rain, 30 had rain.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "rain-forecast",
+      "locale": "en",
+      "promptHash": "b74bee9cff627ba0fa203d71ee86d4178ead40b2a0ac2afc7927ff8350d1f5ec",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"The lab trained the rainfall model on data from 2016 to 2022.\"},{\"id\":\"q2\",\"choice\":\"B\",\"quote\":\"Of the 50 days with a forecast of a 70% chance of rain, 30 had rain.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The test used 2023 data from a single coastal station.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"Of the 50 days with a forecast of a 70% chance of rain, 30 had rain.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "clinic-triage",
+      "locale": "pt",
+      "promptHash": "05a0d044fc28bc5e334c764eec0e2ba018bebafd126ab971e26669435a4593e5",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"Em abril, a equipe mudou a classificação de 12 dos 80 pedidos revisados.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A clínica encaminhou para revisão manual os pedidos com pontuação inferior a 60.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"O relatório de maio excluiu os pedidos cancelados antes da consulta.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"A triagem automática foi testada apenas em pedidos de consulta sem urgência.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "clinic-triage",
+      "locale": "pt",
+      "promptHash": "05a0d044fc28bc5e334c764eec0e2ba018bebafd126ab971e26669435a4593e5",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"Em abril, a equipe mudou a classificação de 12 dos 80 pedidos revisados.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"A clínica encaminhou para revisão manual os pedidos com pontuação inferior a 60.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"O relatório de maio excluiu os pedidos cancelados antes da consulta.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"A triagem automática foi testada apenas em pedidos de consulta sem urgência.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "clinic-triage",
+      "locale": "en",
+      "promptHash": "c5d4aecdb73a4b1990c3b63588aa854b17a15c63e98b21dc2d8d65addd121500",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"In April, the team changed the classification of 12 of the 80 requests reviewed.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The clinic sent requests scoring below 60 for manual review.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"The May report excluded requests cancelled before the appointment.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"Automated triage was tested only on non-urgent appointment requests.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "clinic-triage",
+      "locale": "en",
+      "promptHash": "c5d4aecdb73a4b1990c3b63588aa854b17a15c63e98b21dc2d8d65addd121500",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"C\",\"quote\":\"In April, the team changed the classification of 12 of the 80 requests reviewed.\"},{\"id\":\"q2\",\"choice\":\"A\",\"quote\":\"The clinic sent requests scoring below 60 for manual review.\"},{\"id\":\"q3\",\"choice\":\"C\",\"quote\":\"The May report excluded requests cancelled before the appointment.\"},{\"id\":\"q4\",\"choice\":\"B\",\"quote\":\"Automated triage was tested only on non-urgent appointment requests.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "bus-service",
+      "locale": "pt",
+      "promptHash": "3117bc794b642f98aa3013f7428289b9497e2c928037eee173d6756ee23e8c75",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"Em junho, os embarques de domingo cresceram 18% frente a junho do ano anterior.\"},{\"id\":\"q2\",\"choice\":\"C\",\"quote\":\"O passe gratuito vale apenas aos domingos nas linhas municipais.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"A empresa estima que a nova garagem permitirá acrescentar oito viagens diárias a partir de agosto.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"A contagem de passageiros registra cada embarque, inclusive nas baldeações.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "bus-service",
+      "locale": "pt",
+      "promptHash": "3117bc794b642f98aa3013f7428289b9497e2c928037eee173d6756ee23e8c75",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"Em junho, os embarques de domingo cresceram 18% frente a junho do ano anterior.\"},{\"id\":\"q2\",\"choice\":\"C\",\"quote\":\"O passe gratuito vale apenas aos domingos nas linhas municipais.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"A empresa estima que a nova garagem permitirá acrescentar oito viagens diárias a partir de agosto.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"A contagem de passageiros registra cada embarque, inclusive nas baldeações.\"}]"
+    },
+    {
+      "model": "tfidf",
+      "id": "bus-service",
+      "locale": "en",
+      "promptHash": "265b1e81b6eef22042f7e3b076fddfe2b6eca790bfa886c7ca2ac79d25aa7663",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"In June, Sunday boardings rose 18% compared with June of the previous year.\"},{\"id\":\"q2\",\"choice\":\"C\",\"quote\":\"The free pass is valid only on Sundays on municipal routes.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The operator estimates that the new depot will allow eight extra daily trips from August.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"The passenger count records each boarding, including transfers.\"}]"
+    },
+    {
+      "model": "bm25",
+      "id": "bus-service",
+      "locale": "en",
+      "promptHash": "265b1e81b6eef22042f7e3b076fddfe2b6eca790bfa886c7ca2ac79d25aa7663",
+      "raw": "[{\"id\":\"q1\",\"choice\":\"B\",\"quote\":\"In June, Sunday boardings rose 18% compared with June of the previous year.\"},{\"id\":\"q2\",\"choice\":\"C\",\"quote\":\"The free pass is valid only on Sundays on municipal routes.\"},{\"id\":\"q3\",\"choice\":\"B\",\"quote\":\"The operator estimates that the new depot will allow eight extra daily trips from August.\"},{\"id\":\"q4\",\"choice\":\"C\",\"quote\":\"The passenger count records each boarding, including transfers.\"}]"
+    }
+  ]
+}

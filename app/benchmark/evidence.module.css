@@ -1,0 +1,13 @@
+.section h2 { margin:0 0 .7rem; line-height:1.18; font-size:1.55rem }
+.section p,.section summary,.stats,.table caption {font: .97rem/1.55 system-ui,sans-serif}
+.section p { margin:.6rem 0 1rem }
+.section summary { cursor:pointer; font-weight:600; color:var(--destaque) }
+.section blockquote {border-left:3px solid var(--destaque);margin:1rem 0;padding:.45rem 1rem;font-size:1.2rem}
+.stats { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:1.4rem 0;gap:1rem }
+.stats div {padding-top:.7rem;border-top:1px solid var(--linha);display:flex;flex-direction:column;justify-content:space-between}
+.stats dt,.section .note,.table caption { color:var(--tinta-suave);font-size:.86rem }
+.stats dd {font:600 2rem/1.2 Georgia,serif; margin:.35rem 0;color:var(--destaque)}
+.table caption {text-align:left;margin-bottom:.5rem}
+.table tbody th {color:var(--tinta);text-transform:none;letter-spacing:0;white-space:nowrap}
+.table td,.table th:not(:first-child) {text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.stats{gap:.45rem}.stats dt{font-size:.76rem}.stats dd{font-size:1.2rem}.section h2{font-size:1.35rem}}

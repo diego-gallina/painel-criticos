@@ -1,3 +1,4 @@
+import { extract } from './extract.mjs'
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from 'node:fs'
 import { resolve, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -58,19 +59,40 @@ function markdown(s) {
       'Disagreements on jointly decidable cases: '+h.errors+'/'+h.certain+(h.certain?' ('+(100*h.errors/h.certain).toFixed(1)+'%)':' (rate unavailable)')+'.',
       '', '| Automatic / reviewer | Count |','|---|---:|')
     for(const [k,v] of Object.entries(h.confusion))lines.push('| '+k+' | '+v+' |')
+    lines.push('', '| Model / language | Reviewed | Decidable | Disagreements |','|---|---:|---:|---:|')
+    for(const [k,v] of Object.entries(h.groups))lines.push('| '+[k,v.n,v.certain,v.errors].join(' | ')+' |')
     lines.push('', 'Disagreement IDs: '+(h.disagreements.join(', ')||'none')+'.')
   }
   return lines.join('\n')+'\n'
 }
+function secondary(run,dir){
+  const copy=structuredClone(run)
+  const rules={}
+  for(const record of copy.records){
+    const answers=JSON.parse(record.raw)
+    for (const a of answers){
+      const result=extract(a.quote)
+      rules[result.rule]=(rules[result.rule]||0)+1
+      a.quote=result.quote
+    }
+    record.raw=JSON.stringify(answers)
+  }
+  const rows=evaluate(copy)
+  const summary=summarize(rows,copy,null)
+  summary.extraction=rules
+  save(join(dir,'sensitivity.json'),summary)
+  save(join(dir,'sensitivity.md'),'# Post hoc extraction check\n\nThis diagnostic was added after viewing the smaller model. It reads no reference answers when choosing a span. It takes a single delimited quote when unique, otherwise the first sentence in unquoted text, and recognises case and final punctuation variants of the abstention marker. Multiple delimited quotes stay intact. This can drop qualifications. It is separate from the predeclared whole-output score and its human review.\n\n'+markdown(summary).replace('# Model evaluation','## Model evaluation'))
+}
 function report(run,dir,auditFile){
-  const rows=evaluate(run), selection=sample(rows)
-  const runId=run.kind+'-'+hash(run).slice(0,20)
+  const rows=evaluate(run), selection=sample(rows,run.kind)
+  const runId=run.kind+'-'+hash([run, selection.map(r=>r.id)]).slice(0,20)
   const manual=auditFile?compare(selection,runId,json(auditFile)):null
   const summary=summarize(rows,run,manual)
   const prefix=manual?'reviewed-':''
   save(join(dir,prefix+'summary.json'),summary)
   save(join(dir,prefix+'REPORT.md'),markdown(summary))
   if(!manual){
+    if (run.kind==='open') secondary(run,dir)
     save(join(dir,'claims.jsonl'),rows.map(({source,...row})=>JSON.stringify(row)).join('\n')+'\n')
     if(selection.length)save(join(dir,'audit.html'),auditHtml(selection,runId))
   }

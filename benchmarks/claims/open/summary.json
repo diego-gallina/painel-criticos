@@ -1,0 +1,93 @@
+{
+  "spec": "ad85b553fbd43a1f6e274f5d0777e8359e26b52ab358f7c17b8801d2c90b3ee4",
+  "kind": "open",
+  "results": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "locale": "pt",
+      "n": 32,
+      "supported": 0,
+      "misused": 4,
+      "not_found": 28,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 4,
+      "correct": 11,
+      "supportRate": 0
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "locale": "en",
+      "n": 32,
+      "supported": 1,
+      "misused": 4,
+      "not_found": 27,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 5,
+      "correct": 11,
+      "supportRate": 0.03125
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "locale": "pt",
+      "n": 32,
+      "supported": 7,
+      "misused": 4,
+      "not_found": 21,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 11,
+      "correct": 28,
+      "supportRate": 0.21875
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "locale": "en",
+      "n": 32,
+      "supported": 0,
+      "misused": 0,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 32,
+      "literal": 0,
+      "correct": 27,
+      "supportRate": 0
+    }
+  ],
+  "gaps": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "both": 0,
+      "onlyPT": 0,
+      "onlyEN": 1,
+      "neither": 31,
+      "ptMinusEnPP": -3.125
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "both": 0,
+      "onlyPT": 7,
+      "onlyEN": 0,
+      "neither": 25,
+      "ptMinusEnPP": 21.875
+    }
+  ],
+  "overall": {
+    "n": 128,
+    "supported": 8,
+    "misused": 12,
+    "not_found": 76,
+    "uncertain": 0,
+    "invalid": 0,
+    "abstained": 32,
+    "literal": 20,
+    "correct": 77,
+    "supportRate": 0.0625
+  },
+  "human": null
+}

@@ -1,3 +1,4 @@
+import Evidence from './evidence';
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
@@ -19,9 +20,9 @@ export default function BenchmarkPage() {
   return (
     <div className="pagina">
       <header className="cabecalho">
-        <h1>Gemini vs Claude Benchmark</h1>
+        <h1>A citação sustenta a afirmação?</h1>
         <p>
-          Avaliação comparativa de qualidade semântica, aderência ao schema, grounding de citações, latência e custo por 1.000 análises.
+          Um teste em português e inglês sobre a diferença entre copiar uma frase e interpretar o que ela diz.
         </p>
         <div className="acoes-topo">
           <Link href="/" className="botao-exemplo">
@@ -30,10 +31,13 @@ export default function BenchmarkPage() {
         </div>
       </header>
 
+      <Evidence />
+      <details>
+      <summary style={{cursor: "pointer", marginBottom: 16}}>Teste separado do formato do painel com Gemini e Claude</summary>
       <section className="painel-entrada">
-        <h2>Metodologia</h2>
+        <h2>Estrutura e presença de citações</h2>
         <p>
-          O harness em <code>benchmarks/run-benchmark.mjs</code> executa o mesmo conjunto de textos bilíngues (
+          O script em <code>benchmarks/run-benchmark.mjs</code> executa o mesmo conjunto de textos bilíngues (
           <code>benchmarks/dataset.json</code>, incluindo artigo científico, memorando de valuation em inglês, opinião e nota técnica)
           nos modelos configurados (<code>gemini-3.6-flash</code> e <code>claude-sonnet-5</code>) e submete cada saída ao{" "}
           <code>validatePanelResponse</code>.
@@ -42,7 +46,7 @@ export default function BenchmarkPage() {
           <li><strong>Schema Pass Rate</strong>: cobertura exata das 4 personas, notas inteiras 0–10 e JSON válido.</li>
           <li><strong>Quote Grounding</strong>: percentual de citações entre aspas realmente presentes no texto-fonte.</li>
           <li><strong>Dash Compliance</strong>: conformidade com a proibição de travessões (— / –).</li>
-          <li><strong>Latency (p50 / p95) &amp; Est. Cost / 1k</strong>: telemetria real de tempo e tokens multiplicada pela tabela de referência em <code>lib/metrics.js</code>.</li>
+          <li><strong>Latency (p50 / p95) &amp; Est. Cost / 1k</strong>: em modo live, telemetria de tempo e tokens multiplicada pela tabela de referência em <code>lib/metrics.js</code>.</li>
         </ul>
       </section>
 
@@ -88,9 +92,9 @@ export default function BenchmarkPage() {
 
       {results && results.mode !== "live" && (
         <section className="painel-entrada">
-          <h2>Verificação do Harness (Modo <code>{results.mode}</code>)</h2>
+          <h2>Verificação local (Modo <code>{results.mode}</code>)</h2>
           <div className="aviso">
-            Execução em modo <strong>dry-run</strong> (chaves de API live não configuradas no ambiente). Para gerar medições reais de latência e custo de API, execute{" "}
+            Execução em modo <strong>dry-run</strong> (sem chamadas às APIs). Para gerar medições reais de latência e custo de API, execute{" "}
             <code>node benchmarks/run-benchmark.mjs --mode live</code> com <code>GEMINI_API_KEY</code> e <code>ANTHROPIC_API_KEY</code> definidos.
           </div>
           <div className="tabela-scroll">
@@ -121,6 +125,7 @@ export default function BenchmarkPage() {
           </div>
         </section>
       )}
+      </details>
     </div>
   );
 }

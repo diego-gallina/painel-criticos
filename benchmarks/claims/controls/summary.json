@@ -1,0 +1,93 @@
+{
+  "spec": "ae6a0fa3842b788a16b76542a3c89c6709ccf7deaa7ab1b6ebce5ec10732797c",
+  "kind": "baseline",
+  "results": [
+    {
+      "model": "tfidf",
+      "locale": "pt",
+      "n": 32,
+      "supported": 16,
+      "misused": 16,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 32,
+      "correct": 16,
+      "supportRate": 0.5
+    },
+    {
+      "model": "tfidf",
+      "locale": "en",
+      "n": 32,
+      "supported": 18,
+      "misused": 14,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 32,
+      "correct": 18,
+      "supportRate": 0.5625
+    },
+    {
+      "model": "bm25",
+      "locale": "pt",
+      "n": 32,
+      "supported": 16,
+      "misused": 16,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 32,
+      "correct": 17,
+      "supportRate": 0.5
+    },
+    {
+      "model": "bm25",
+      "locale": "en",
+      "n": 32,
+      "supported": 18,
+      "misused": 14,
+      "not_found": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "abstained": 0,
+      "literal": 32,
+      "correct": 19,
+      "supportRate": 0.5625
+    }
+  ],
+  "gaps": [
+    {
+      "model": "tfidf",
+      "both": 15,
+      "onlyPT": 1,
+      "onlyEN": 3,
+      "neither": 13,
+      "ptMinusEnPP": -6.25
+    },
+    {
+      "model": "bm25",
+      "both": 15,
+      "onlyPT": 1,
+      "onlyEN": 3,
+      "neither": 13,
+      "ptMinusEnPP": -6.25
+    }
+  ],
+  "overall": {
+    "n": 128,
+    "supported": 68,
+    "misused": 60,
+    "not_found": 0,
+    "uncertain": 0,
+    "invalid": 0,
+    "abstained": 0,
+    "literal": 128,
+    "correct": 70,
+    "supportRate": 0.53125
+  },
+  "human": null
+}
